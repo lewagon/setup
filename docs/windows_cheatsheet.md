@@ -106,7 +106,7 @@ Hit **Start** and type `Windows Defender Firewall` and open it.
 
 Click on **Advanced Settings**
 
-Right click on **Inboud Rules** and select **New Rule...**. Under **Rule Type** leave `Program` selected and hit **Next**.
+Right click on **Inbound Rules** and select **New Rule...**. Under **Rule Type** leave `Program` selected and hit **Next**.
 
 For the program, Select `The program path:` and paste this path: `%SystemRoot%\System32\wsl.exe`. Click on **Next**.
 
@@ -120,7 +120,7 @@ Repeat the whole process by creating a **Outbound Rule** with the same settings,
 
 ## Insecure World Writable
 
-The warning `Insecure world writable dir /mnt/c in PATH, mode 040777` is caused by the two differents way of Windows & Linux to deal with file permissions.
+The warning `Insecure world writable dir /mnt/c in PATH, mode 040777` is caused by the two different way of Windows & Linux to deal with file permissions.
 To silence those warnings:
 
 ```bash

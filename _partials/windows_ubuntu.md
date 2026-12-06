@@ -16,7 +16,7 @@ If the Ubuntu installation did not resume, try it again:
 </summary>
 
 
-If you are running Windows 10, let's install Ubuntu throught the Microsoft Store:
+If you are running Windows 10, let's install Ubuntu through the Microsoft Store:
 
 - Click on `Start`
 - Type  `Microsoft Store`
